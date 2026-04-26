@@ -2,23 +2,7 @@
 
 A terminal Pomodoro timer with animated rockets.
 
-```
-╭────────────────────────────────────────╮
-│           P O M O D O R O              │
-│              session 1                 │
-│                                        │
-│     ████  █████        ███   ███       │
-│         █ █       ●   █   █ █   █      │
-│      ███  ████        █   █ █   █      │
-│     █         █   ●   █   █ █   █      │
-│     █████ ████         ███   ███       │
-│                                        │
-│     ██████████████████████             │
-│                                        │
-│              ▶  FOCUS                 │
-│    space: pause/resume  •  q: quit     │
-╰────────────────────────────────────────╯
-```
+![pomocli](assets/pomo.png)
 
 ## Usage
 
